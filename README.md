@@ -108,3 +108,34 @@ Intelligent_Mixer_AI/
 
 ---
 Developed as an experimental AI and predictive maintenance prototype.
+
+## Installation and Usage
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/nikitasingam/Intelligent-Mixer-AI.git
+cd Intelligent-Mixer-AI
+```
+
+### 2. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the Streamlit dashboard
+
+```bash
+streamlit run app.py
+```
+
+### 4. Use the application
+
+- Enter industrial equipment sensor readings.
+- Select the equipment ID and operating mode.
+- Click **Analyze Equipment**.
+- View the anomaly prediction and probability.
+
+**Note:** The trained model files must be available in the `models/` directory before running the dashboard. This prototype uses synthetic industrial sensor data and is not validated for real-world industrial decisions.
+
